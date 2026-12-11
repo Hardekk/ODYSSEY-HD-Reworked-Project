@@ -38,19 +38,32 @@ The specs above are for 1080p with the game on High. Higher resolution textures 
 
 Original on the left, the mod on the right, same zoom. The Ikaros board shows the original, Balanced (2K) and Ultimate (4K) side by side.
 
-<p align="center"><img src="nexus/comparisons/01_Spartan_Greaves.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/03_Persian_Shield.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/04_Axe_of_Pwelu.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/Ikaros_1K_2K_4K.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/06_Leopard.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/07_Bear.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/08_Crocodile.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/09_Rough_Marble.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/10_Limestone.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/11_Mountain_Rock.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/12_Adrestia_Hull_Planks.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/13_Weathered_Wood.jpg?v=3" alt=""></p>
-<p align="center"><img src="nexus/comparisons/14_Ship_Bronze_Trim.jpg?v=3" alt=""></p>
+<p align="center"><b>Spartan Greaves</b></p>
+<p align="center"><img src="nexus/comparisons/01_Spartan_Greaves.jpg?v=4" alt="Spartan Greaves"></p>
+<p align="center"><b>Persian Shield</b></p>
+<p align="center"><img src="nexus/comparisons/03_Persian_Shield.jpg?v=4" alt="Persian Shield"></p>
+<p align="center"><b>Axe of Pwelu</b></p>
+<p align="center"><img src="nexus/comparisons/04_Axe_of_Pwelu.jpg?v=4" alt="Axe of Pwelu"></p>
+<p align="center"><b>Ikaros</b></p>
+<p align="center"><img src="nexus/comparisons/Ikaros_1K_2K_4K.jpg?v=4" alt="Ikaros"></p>
+<p align="center"><b>Leopard</b></p>
+<p align="center"><img src="nexus/comparisons/06_Leopard.jpg?v=4" alt="Leopard"></p>
+<p align="center"><b>Bear</b></p>
+<p align="center"><img src="nexus/comparisons/07_Bear.jpg?v=4" alt="Bear"></p>
+<p align="center"><b>Crocodile</b></p>
+<p align="center"><img src="nexus/comparisons/08_Crocodile.jpg?v=4" alt="Crocodile"></p>
+<p align="center"><b>Rough Marble</b></p>
+<p align="center"><img src="nexus/comparisons/09_Rough_Marble.jpg?v=4" alt="Rough Marble"></p>
+<p align="center"><b>Limestone</b></p>
+<p align="center"><img src="nexus/comparisons/10_Limestone.jpg?v=4" alt="Limestone"></p>
+<p align="center"><b>Mountain Rock</b></p>
+<p align="center"><img src="nexus/comparisons/11_Mountain_Rock.jpg?v=4" alt="Mountain Rock"></p>
+<p align="center"><b>Adrestia Hull Planks</b></p>
+<p align="center"><img src="nexus/comparisons/12_Adrestia_Hull_Planks.jpg?v=4" alt="Adrestia Hull Planks"></p>
+<p align="center"><b>Weathered Wood</b></p>
+<p align="center"><img src="nexus/comparisons/13_Weathered_Wood.jpg?v=4" alt="Weathered Wood"></p>
+<p align="center"><b>Ship Bronze Trim</b></p>
+<p align="center"><img src="nexus/comparisons/14_Ship_Bronze_Trim.jpg?v=4" alt="Ship Bronze Trim"></p>
 
 <p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
