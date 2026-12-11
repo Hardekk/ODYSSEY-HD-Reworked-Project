@@ -36,7 +36,7 @@ The specs above are for 1080p with the game on High. Higher resolution textures 
 
 <p align="center"><img src="nexus/title_3.png" alt=""></p>
 
-Same zoom, lit with the colour and normal maps. Left: original, right: this mod.
+Original on the left, the mod on the right, same zoom. The Ikaros board shows the original, Balanced (2K) and Ultimate (4K) side by side.
 
 <p align="center"><img src="nexus/comparisons/01_Spartan_Greaves.jpg" alt=""></p>
 <p align="center"><img src="nexus/comparisons/03_Persian_Shield.jpg" alt=""></p>
