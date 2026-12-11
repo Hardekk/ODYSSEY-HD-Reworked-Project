@@ -78,6 +78,14 @@ Each image shows the same spot at the same zoom: original 1024, Balanced 2048 an
 <p align="center"><img src="nexus/boards/red-sea-fan.jpg" alt="Red Sea Fan"></p>
 <p align="center"><b>Soil</b></p>
 <p align="center"><img src="nexus/boards/soil.jpg" alt="Soil"></p>
+<p align="center"><b>Wolf</b></p>
+<p align="center"><img src="nexus/boards/wolf.jpg" alt="Wolf"></p>
+<p align="center"><b>Wild Boar</b></p>
+<p align="center"><img src="nexus/boards/wild-boar.jpg" alt="Wild Boar"></p>
+<p align="center"><b>Sheep</b></p>
+<p align="center"><img src="nexus/boards/sheep.jpg" alt="Sheep"></p>
+<p align="center"><b>Cloth</b></p>
+<p align="center"><img src="nexus/boards/cloth.jpg" alt="Cloth"></p>
 
 <p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
