@@ -64,6 +64,18 @@ Each image shows the same spot at the same zoom: original 1024, Balanced 2048 an
 <p align="center"><img src="nexus/boards/weathered-wood.jpg" alt="Weathered Wood"></p>
 <p align="center"><b>Ship Bronze Trim</b></p>
 <p align="center"><img src="nexus/boards/ship-bronze-trim.jpg" alt="Ship Bronze Trim"></p>
+<p align="center"><b>Cliff</b></p>
+<p align="center"><img src="nexus/boards/cliff.jpg" alt="Cliff"></p>
+<p align="center"><b>Grass</b></p>
+<p align="center"><img src="nexus/boards/grass.jpg" alt="Grass"></p>
+<p align="center"><b>Moss</b></p>
+<p align="center"><img src="nexus/boards/moss.jpg" alt="Moss"></p>
+<p align="center"><b>Pine Needles</b></p>
+<p align="center"><img src="nexus/boards/pine-needles.jpg" alt="Pine Needles"></p>
+<p align="center"><b>Red Sea Fan</b></p>
+<p align="center"><img src="nexus/boards/red-sea-fan.jpg" alt="Red Sea Fan"></p>
+<p align="center"><b>Soil</b></p>
+<p align="center"><img src="nexus/boards/soil.jpg" alt="Soil"></p>
 
 <p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
