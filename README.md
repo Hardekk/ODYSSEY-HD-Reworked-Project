@@ -1,79 +1,73 @@
 <p align="center"><img src="nexus/banner.png?v=4" alt="ODYSSEY HD Reworked Project"></p>
 
-<p align="center"><i>« Χαῖρε, misthios. The Aegean has never looked this sharp. »</i></p>
-
-<p align="center">AI-remastered textures for Assassin's Creed Odyssey · one-click installer · fully reversible<br>
-<b>Download: <a href="https://www.nexusmods.com/assassinscreedodyssey/mods/525">Nexus Mods</a></b></p>
+<p align="center"><b>Download: <a href="https://www.nexusmods.com/assassinscreedodyssey/mods/525">Nexus Mods</a></b></p>
 
 <p align="center"><img src="nexus/divider.png" alt=""></p>
-<p align="center"><img src="nexus/title_1.png" alt="Α · The Prophecy"></p>
 
-Every bronze rivet on a hoplite's greave, every grain of Pentelic marble on the Akropolis, every feather on Ikaros' wings: more than **9,000 textures** of the Greek world, rebuilt at higher resolution with their normal maps and masks so the relief and the light follow.
+<p align="center"><img src="nexus/title_1.png" alt=""></p>
 
-- **Characters**: faces, outfits, armour of Sparta, Athens and the mercenaries
-- **Weapons and mounts**: swords, spears, bows, shields, Phobos and every steed
-- **Ships**: the Adrestia's hull, sails, bronze and rigging
-- **Nature**: rocks, cliffs, ground, sand, bark and plants
-- **Architecture**: marble, limestone, plaster, roofs, temples and statues
-- **Objects**: pottery, furniture, the clutter of the agora
+This mod upscales most of the game's textures, around 9,000 of them, along with their normal maps so the details don't look flat.
 
-Fog, clouds, weather, effects and the interface stay as the gods made them.
+It covers characters, armour, weapons, mounts, ships, rocks, ground, plants, buildings, statues and everyday objects. Sky, fog, effects and the UI are left untouched.
 
 <p align="center"><img src="nexus/divider.png" alt=""></p>
-<p align="center"><img src="nexus/title_2.png" alt="Β · Choose your path"></p>
 
-Four presets, chosen in the installer. Switch at any time: the installer rebuilds the game files from your own originals.
+<p align="center"><img src="nexus/title_2.png" alt=""></p>
 
-| Preset | What it installs | Download | Added to the game folder |
-|---|---|---|---|
-| **AIO Balanced** | Every theme, up to 2K. *The wise choice of the Athenian strategos.* | ≈ 12 GB | ≈ 46 GB |
-| **AIO High** | Balanced, plus 4K where 4K truly shows: characters, weapons, the ground under your feet. *The Spartan way.* | ≈ 25 GB | ≈ 130 GB |
-| **AIO Ultimate** | Every 4K texture of the pack. *Worthy of Olympos, made for first-person play.* | ≈ 32 GB | ≈ 183 GB |
-| **Custom** | The themes you pick, at the level you pick (Balanced, High or Ultimate). | your choice | your choice |
+You pick a preset in the installer, and you can change it later.
 
-<p align="center"><img src="nexus/divider.png" alt=""></p>
-<p align="center"><img src="nexus/title_4.png" alt="Δ · The rite of installation"></p>
+**AIO Balanced**: everything up to 2K. Good for most PCs.  
+About 12 GB to download, 46 GB on disk.
 
-1. Download the **Installer** and the data archives your preset needs (same version).
-2. Extract everything anywhere; your Downloads folder is fine.
-3. Run **ACOD_HD_Setup.exe**. It finds the game by itself (Ubisoft Connect, Steam or Epic); otherwise click *Change*.
-4. Close the game, pick a preset, click **Install**.
+**AIO High**: Balanced, plus 4K on the textures where it makes a real difference.  
+About 25 GB to download, 130 GB on disk.
 
-You can pause at any time. If it stops, click Install again: it resumes where it was.
-If Windows SmartScreen appears: *More info* then *Run anyway* (the setup program is not signed).
+**AIO Ultimate**: everything in 4K.  
+About 32 GB to download, 183 GB on disk.
 
-**Which files do I need?**
-
-- AIO Balanced: the Installer + the 6 theme archives
-- AIO High: + the 6 "4K" and 6 "High" archives
-- AIO Ultimate: + the 6 "Ultimate" archives
-- Custom: the Installer + the archives of the themes and level you pick
+**Custom**: choose the categories you want and their level.
 
 <p align="center"><img src="nexus/divider.png" alt=""></p>
-<p align="center"><img src="nexus/title_5.png" alt="Ε · The oath of the hoplite"></p>
 
-- **Fully reversible**: click Uninstall and every game file is put back exactly as it was, then checked against the original.
-- **Never destructive**: the HD textures are added alongside the original data; only tiny backups of the file tables are kept (a few MB).
-- **Safe with DLCs and updates**: every archive is checked against the one the pack was made from. A texture that does not match stays vanilla, so the game stays consistent.
-- **No game data distributed**: the pack only holds the new textures; everything else is rebuilt from your own installation.
-- The installer never launches the game.
+<p align="center"><img src="nexus/title_4.png" alt=""></p>
 
-After a game update or a launcher file check, open the installer and click Install again.
+1. Download the Installer and the archives for your preset.
+2. Extract them all in the same folder.
+3. Close the game and run **ACOD_HD_Setup.exe**. It should find the game on its own (Ubisoft Connect, Steam or Epic).
+4. Pick a preset and click Install.
 
-<p align="center"><img src="nexus/divider.png" alt=""></p>
-<p align="center"><img src="nexus/title_6.png" alt="Ζ · The agora"></p>
+Files needed:
+- Balanced: Installer + the 6 base archives
+- High: same + the "4K" and "High" archives
+- Ultimate: same + the "Ultimate" archives
+- Custom: Installer + the archives for what you picked
 
-The installer speaks **19 languages** and plays a little music from the Greek coast while it works (it can be muted). There is a quiet mode, so your PC stays usable while it installs.
-
-**Requirements**: Windows 10 / 11 · Assassin's Creed Odyssey, latest version · the free disk space of your preset (shown in the installer before you start).
-
-**Compatibility**: other mods that replace textures in the same .forge files will conflict. Install this pack first, then the other mods, and run the installer again after any change.
+You can pause the install, and if it stops it picks up where it left off. If SmartScreen shows up, click "More info" then "Run anyway", the exe just isn't signed.
 
 <p align="center"><img src="nexus/divider.png" alt=""></p>
-<p align="center"><img src="nexus/title_7.png" alt="Η · The hymn of thanks"></p>
 
-- AI models: 4x-PBRify_UpscalerV4 (colour and data maps), 4x-Normal-RG0 BC1 / BC7 (normal maps)
-- Typefaces under the SIL Open Font License: Aboreto, GFS Neohellenic (Greek Font Society), Forum, Cinzel
-- Assassin's Creed Odyssey © Ubisoft. This is an unofficial fan project, not affiliated with or endorsed by Ubisoft.
+<p align="center"><img src="nexus/title_5.png" alt=""></p>
 
-<p align="center"><i>« Μηδὲν ἄγαν » (nothing in excess), except resolution.</i></p>
+The original game files are never overwritten. Uninstall puts everything back exactly as it was.
+
+If you have a DLC or game version the pack doesn't match, those textures just stay vanilla. After a game update or a file verification in the launcher, run the installer again and click Install.
+
+No game files are shared here, only the new textures. The rest is rebuilt from your own install.
+
+<p align="center"><img src="nexus/divider.png" alt=""></p>
+
+<p align="center"><img src="nexus/title_6.png" alt=""></p>
+
+Requirements: Windows 10 or 11, the latest version of the game, and enough free space for your preset (the installer tells you before starting).
+
+Other mods that change the same textures will conflict. Install this one first, then the others, and run the installer again if you change anything.
+
+The installer is available in 19 languages.
+
+<p align="center"><img src="nexus/divider.png" alt=""></p>
+
+<p align="center"><img src="nexus/title_7.png" alt=""></p>
+
+Upscaled with 4x-PBRify_UpscalerV4 and 4x-Normal-RG0.
+Fonts: Aboreto, GFS Neohellenic, Forum and Cinzel (SIL Open Font License).
+Assassin's Creed Odyssey belongs to Ubisoft. This is a fan project, not affiliated with Ubisoft.
