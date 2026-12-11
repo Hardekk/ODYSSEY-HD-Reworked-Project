@@ -36,34 +36,34 @@ The specs above are for 1080p with the game on High. Higher resolution textures 
 
 <p align="center"><img src="nexus/title_3.png" alt=""></p>
 
-Original on the left, the mod on the right, same zoom. The Ikaros board shows the original, Balanced (2K) and Ultimate (4K) side by side.
+Each image shows the same spot at the same zoom: original 1024, Balanced 2048 and Ultimate 4096.
 
 <p align="center"><b>Spartan Greaves</b></p>
-<p align="center"><img src="nexus/compare/spartan-greaves.jpg" alt="Spartan Greaves"></p>
+<p align="center"><img src="nexus/boards/spartan-greaves.jpg" alt="Spartan Greaves"></p>
 <p align="center"><b>Persian Shield</b></p>
-<p align="center"><img src="nexus/compare/persian-shield.jpg" alt="Persian Shield"></p>
+<p align="center"><img src="nexus/boards/persian-shield.jpg" alt="Persian Shield"></p>
 <p align="center"><b>Axe of Pwelu</b></p>
-<p align="center"><img src="nexus/compare/axe-of-pwelu.jpg" alt="Axe of Pwelu"></p>
+<p align="center"><img src="nexus/boards/axe-of-pwelu.jpg" alt="Axe of Pwelu"></p>
 <p align="center"><b>Ikaros</b></p>
-<p align="center"><img src="nexus/compare/ikaros.jpg" alt="Ikaros"></p>
+<p align="center"><img src="nexus/boards/ikaros.jpg" alt="Ikaros"></p>
 <p align="center"><b>Leopard</b></p>
-<p align="center"><img src="nexus/compare/leopard.jpg" alt="Leopard"></p>
+<p align="center"><img src="nexus/boards/leopard.jpg" alt="Leopard"></p>
 <p align="center"><b>Bear</b></p>
-<p align="center"><img src="nexus/compare/bear.jpg" alt="Bear"></p>
+<p align="center"><img src="nexus/boards/bear.jpg" alt="Bear"></p>
 <p align="center"><b>Crocodile</b></p>
-<p align="center"><img src="nexus/compare/crocodile.jpg" alt="Crocodile"></p>
-<p align="center"><b>Rough Marble</b></p>
-<p align="center"><img src="nexus/compare/rough-marble.jpg" alt="Rough Marble"></p>
+<p align="center"><img src="nexus/boards/crocodile.jpg" alt="Crocodile"></p>
+<p align="center"><b>Weathered Marble</b></p>
+<p align="center"><img src="nexus/boards/rough-marble.jpg" alt="Weathered Marble"></p>
 <p align="center"><b>Limestone</b></p>
-<p align="center"><img src="nexus/compare/limestone.jpg" alt="Limestone"></p>
+<p align="center"><img src="nexus/boards/limestone.jpg" alt="Limestone"></p>
 <p align="center"><b>Mountain Rock</b></p>
-<p align="center"><img src="nexus/compare/mountain-rock.jpg" alt="Mountain Rock"></p>
+<p align="center"><img src="nexus/boards/mountain-rock.jpg" alt="Mountain Rock"></p>
 <p align="center"><b>Adrestia Hull Planks</b></p>
-<p align="center"><img src="nexus/compare/adrestia-hull-planks.jpg" alt="Adrestia Hull Planks"></p>
+<p align="center"><img src="nexus/boards/adrestia-hull-planks.jpg" alt="Adrestia Hull Planks"></p>
 <p align="center"><b>Weathered Wood</b></p>
-<p align="center"><img src="nexus/compare/weathered-wood.jpg" alt="Weathered Wood"></p>
+<p align="center"><img src="nexus/boards/weathered-wood.jpg" alt="Weathered Wood"></p>
 <p align="center"><b>Ship Bronze Trim</b></p>
-<p align="center"><img src="nexus/compare/ship-bronze-trim.jpg" alt="Ship Bronze Trim"></p>
+<p align="center"><img src="nexus/boards/ship-bronze-trim.jpg" alt="Ship Bronze Trim"></p>
 
 <p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
