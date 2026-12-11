@@ -41,7 +41,7 @@ Original on the left, the mod on the right, same zoom. The Ikaros board shows th
 <p align="center"><img src="nexus/comparisons/01_Spartan_Greaves.jpg" alt=""></p>
 <p align="center"><img src="nexus/comparisons/03_Persian_Shield.jpg" alt=""></p>
 <p align="center"><img src="nexus/comparisons/04_Axe_of_Pwelu.jpg" alt=""></p>
-<p align="center"><img src="nexus/comparisons/Ikaros_1K_2K_4K.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/Ikaros_1K_2K_4K.jpg?v=2" alt=""></p>
 <p align="center"><img src="nexus/comparisons/06_Leopard.jpg" alt=""></p>
 <p align="center"><img src="nexus/comparisons/07_Bear.jpg" alt=""></p>
 <p align="center"><img src="nexus/comparisons/08_Crocodile.jpg" alt=""></p>
