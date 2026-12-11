@@ -17,15 +17,20 @@ It covers characters, armour, weapons, mounts, ships, rocks, ground, plants, bui
 You pick a preset in the installer, and you can change it later.
 
 **Balanced**: everything up to 2K. Good for most PCs.  
-About 12 GB to download, 46 GB on disk.
+About 12 GB to download, 46 GB on disk.  
+For 60 fps: 6 GB graphics card (RTX 2060 / RX 5600 XT), 16 GB RAM.
 
 **High**: Balanced, plus 4K on the textures where it makes a real difference.  
-About 25 GB to download, 130 GB on disk.
+About 25 GB to download, 130 GB on disk.  
+For 60 fps: 8 GB graphics card (RTX 2070 / RX 6600 XT), 16 GB RAM, SSD.
 
 **Ultimate**: everything in 4K.  
-About 32 GB to download, 183 GB on disk.
+About 32 GB to download, 183 GB on disk.  
+For 60 fps: 12 GB graphics card (RTX 3060 12 GB / RX 6700 XT), 16 GB RAM, SSD.
 
 **Custom**: choose the categories you want and their level.
+
+The specs above are for 1080p with the game on High. Higher resolution textures mostly need more video memory, not a faster card.
 
 <p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
