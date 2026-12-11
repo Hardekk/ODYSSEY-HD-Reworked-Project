@@ -1,4 +1,4 @@
-<p align="center"><img src="nexus/banner.png?v=3" alt="ODYSSEY HD Reworked Project"></p>
+<p align="center"><img src="nexus/banner.png?v=4" alt="ODYSSEY HD Reworked Project"></p>
 
 <p align="center"><i>« Χαῖρε, misthios. The Aegean has never looked this sharp. »</i></p>
 
