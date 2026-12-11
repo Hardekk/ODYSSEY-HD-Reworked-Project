@@ -2,7 +2,7 @@
 
 <p align="center"><b>Download: <a href="https://www.nexusmods.com/assassinscreedodyssey/mods/525">Nexus Mods</a></b></p>
 
-<p align="center"><img src="nexus/divider.png" alt=""></p>
+<p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
 <p align="center"><img src="nexus/title_1.png" alt=""></p>
 
@@ -10,7 +10,7 @@ This mod upscales most of the game's textures, around 9,000 of them, along with 
 
 It covers characters, armour, weapons, mounts, ships, rocks, ground, plants, buildings, statues and everyday objects. Sky, fog, effects and the UI are left untouched.
 
-<p align="center"><img src="nexus/divider.png" alt=""></p>
+<p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
 <p align="center"><img src="nexus/title_2.png" alt=""></p>
 
@@ -27,7 +27,7 @@ About 32 GB to download, 183 GB on disk.
 
 **Custom**: choose the categories you want and their level.
 
-<p align="center"><img src="nexus/divider.png" alt=""></p>
+<p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
 <p align="center"><img src="nexus/title_4.png" alt=""></p>
 
@@ -44,7 +44,7 @@ Files needed:
 
 You can pause the install, and if it stops it picks up where it left off. If SmartScreen shows up, click "More info" then "Run anyway", the exe just isn't signed.
 
-<p align="center"><img src="nexus/divider.png" alt=""></p>
+<p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
 <p align="center"><img src="nexus/title_5.png" alt=""></p>
 
@@ -54,7 +54,7 @@ If you have a DLC or game version the pack doesn't match, those textures just st
 
 No game files are shared here, only the new textures. The rest is rebuilt from your own install.
 
-<p align="center"><img src="nexus/divider.png" alt=""></p>
+<p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
 <p align="center"><img src="nexus/title_6.png" alt=""></p>
 
@@ -64,7 +64,7 @@ Other mods that change the same textures will conflict. Install this one first, 
 
 The installer is available in 19 languages.
 
-<p align="center"><img src="nexus/divider.png" alt=""></p>
+<p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
 <p align="center"><img src="nexus/title_7.png" alt=""></p>
 
