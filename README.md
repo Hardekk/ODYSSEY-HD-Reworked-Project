@@ -34,6 +34,26 @@ The specs above are for 1080p with the game on High. Higher resolution textures 
 
 <p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
 
+<p align="center"><img src="nexus/title_3.png" alt=""></p>
+
+Same zoom, lit with the colour and normal maps. Left: original, right: this mod.
+
+<p align="center"><img src="nexus/comparisons/01_Spartan_Greaves.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/03_Persian_Shield.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/04_Axe_of_Pwelu.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/Ikaros_1K_2K_4K.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/06_Leopard.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/07_Bear.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/08_Crocodile.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/09_Rough_Marble.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/10_Limestone.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/11_Mountain_Rock.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/12_Adrestia_Hull_Planks.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/13_Weathered_Wood.jpg" alt=""></p>
+<p align="center"><img src="nexus/comparisons/14_Ship_Bronze_Trim.jpg" alt=""></p>
+
+<p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
+
 <p align="center"><img src="nexus/title_4.png" alt=""></p>
 
 1. Download the Installer and the archives for your preset.
