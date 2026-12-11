@@ -16,13 +16,13 @@ It covers characters, armour, weapons, mounts, ships, rocks, ground, plants, bui
 
 You pick a preset in the installer, and you can change it later.
 
-**AIO Balanced**: everything up to 2K. Good for most PCs.  
+**Balanced**: everything up to 2K. Good for most PCs.  
 About 12 GB to download, 46 GB on disk.
 
-**AIO High**: Balanced, plus 4K on the textures where it makes a real difference.  
+**High**: Balanced, plus 4K on the textures where it makes a real difference.  
 About 25 GB to download, 130 GB on disk.
 
-**AIO Ultimate**: everything in 4K.  
+**Ultimate**: everything in 4K.  
 About 32 GB to download, 183 GB on disk.
 
 **Custom**: choose the categories you want and their level.
