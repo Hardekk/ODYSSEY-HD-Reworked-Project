@@ -30,11 +30,13 @@ For 60 fps: 8 GB graphics card (RTX 2070 / RX 6600 XT), 16 GB RAM, SSD.
 
 You also pick the zone: Greece, Atlantis, or both. Outside the chosen zone only weapons and armour are upscaled, which saves disk space if you only play one of them.
 
-Two options, ticked by default:
-- **Terrain relief**: a light parallax on the ground (paths, soil, rock), through 3DMigoto. No overlay, no in-game keys. Skipped if another mod already uses d3d11.dll or d3dx.ini.
-- **Distant detail**: detailed models, vegetation and buildings stay visible about twice as far.
+Options:
+- **Distant detail** (ticked by default): detailed models, vegetation and buildings stay visible about twice as far, and far building LODs don't disappear anymore.
+- **PathLight lighting** (ticked by default): ray-traced style lighting on top of the game (ReShade 6.8 + the GDstudio menu).
+- **+ DLSS 5** (experimental): neural rendering ("like DLSS 5") under PathLight.
+- **Neural rendering only** (experimental): the same neural rendering without PathLight.
 
-Both are removed when you uninstall.
+All of them are removed when you uninstall.
 
 The specs above are for 1080p with the game on High. Higher resolution textures mostly need more video memory, not a faster card.
 
@@ -146,6 +148,20 @@ The installer is available in 19 languages.
 <p align="center"><img src="nexus/title_7.png" alt=""></p>
 
 Upscaled with 4x-PBRify_UpscalerV4 and 4x-Normal-RG0. Relief depth from Depth Anything V2 Large (CC BY-NC 4.0).
-Terrain relief through 3DMigoto 1.3.16 (MIT / GPL v3, licences and source included).
+PathLight, GDstudio and HoteNR by Timmyss. ReShade 6.8 by crosire (BSD-3-Clause). Neural rendering: Mochizuki engine (MIT) and NVIDIA's DLSS 5 runtime (NVIDIA's terms).
 Fonts: Aboreto, GFS Neohellenic, Forum and Cinzel (SIL Open Font License).
 Assassin's Creed Odyssey belongs to Ubisoft. This is a fan project, not affiliated with Ubisoft.
+
+## Source code
+
+The source of everything compiled in the installer is in [`source/`](source/), with the build steps in [BUILD.md](BUILD.md):
+- `source/installer`: the installer (Python) and the setup executable (C).
+- `source/GDstudio`: the GDstudio ReShade add-on (C++).
+- `source/HoteNR`: the HoteNR neural rendering add-on (C++) and the build script of the Mochizuki engine.
+- `source/PathLight`: the PathLight shader.
+
+## AI disclosure
+
+AI obviously helped me build the launcher and the setup executable, and translated the installer into its 19 languages. It also helped me understand how the game stores its textures, especially the many copies of the same texture spread across the game's archives, so that each one is replaced (that is basically why the folders are that big).
+
+Finally, it helped me make the DX11 bridge for the DLSS 5 part, for AMD and NVIDIA. It also did everything about the DLSS 5 support for NVIDIA cards: I'm an AMD user and couldn't do it by myself, so I'm not sure it even works on those graphics cards.
