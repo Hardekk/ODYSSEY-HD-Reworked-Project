@@ -155,7 +155,7 @@ Assassin's Creed Odyssey belongs to Ubisoft. This is a fan project, not affiliat
 
 ## Source code
 
-The source code is not public for now. The project is still in development, and I keep my work to myself while it is, so that nobody takes it. The third-party components used by the mod keep their own licences, which are shipped with it.
+While the project is a work in progress, its source code stays private, so that nobody takes my work before it is finished. It may become more open once a stable version is released. The third-party components used by the mod keep their own licences, which are shipped with it.
 
 ## AI disclosure
 
