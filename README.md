@@ -1,6 +1,6 @@
 <p align="center"><img src="nexus/banner.png?v=4" alt="ODYSSEY HD Reworked Project"></p>
 
-<p align="center"><b>Download: <a href="https://www.nexusmods.com/assassinscreedodyssey/mods/525">Nexus Mods</a> · <a href="https://github.com/Hardekk/ODYSSEY-HD-Reworked-Project/releases/tag/v1.0">Installer 1.0 (GitHub)</a></b><br>
+<p align="center"><b>Download: <a href="https://www.nexusmods.com/assassinscreedodyssey/mods/525">Nexus Mods</a> · <a href="https://github.com/Hardekk/ODYSSEY-HD-Reworked-Project/releases/latest">Installer 1.1 (GitHub)</a></b><br>
 Installer launcher scan: <a href="https://www.virustotal.com/gui/file/f1ec827a99fd1fdc21105acd73749eeb6f19c326b851226fd8efe2ddae49dfdb">VirusTotal</a></p>
 
 <p align="center"><img src="nexus/divider.png?v=2" alt=""></p>
