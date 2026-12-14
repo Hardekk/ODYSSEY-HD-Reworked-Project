@@ -166,3 +166,7 @@ The source of everything compiled in the installer is in [`source/`](source/), w
 AI obviously helped me build the launcher and the setup executable, and translated the installer into its 19 languages. It also helped me understand how the game stores its textures, especially the many copies of the same texture spread across the game's archives, so that each one is replaced (that is basically why the folders are that big).
 
 Finally, it helped me make the DX11 bridge for the DLSS 5 part, for AMD and NVIDIA. It also did everything about the DLSS 5 support for NVIDIA cards: I'm an AMD user and couldn't do it by myself, so I'm not sure it even works on those graphics cards.
+
+## License
+
+All rights reserved. The source code is here to be read and checked, not reused: see [LICENSE](LICENSE). Third-party components keep their own licences.
