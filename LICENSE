@@ -1,15 +1,11 @@
 Copyright (c) 2026 Timmyss. All rights reserved.
 
 ODYSSEY HD Reworked Project, GDstudio, HoteNR, PathLight, the installer, the launcher, the textures, the images
-and every other file in this repository that is not listed below are the property of their author.
+and every other file of this project that is not a third-party component are the property of their author.
 
-The source code is published so that it can be read and checked. No licence is granted: you may not copy,
-modify, redistribute, re-upload, sell or reuse any part of it, in whole or in part, nor build and distribute it,
-without the author's written permission.
+No licence is granted: you may not copy, modify, redistribute, re-upload, sell, reverse engineer or reuse any part
+of it, in whole or in part, without the author's written permission.
 
-Third-party components keep their own licences, which this notice does not change. They are in:
-- source/GDstudio/externe and source/HoteNR/externe (Dear ImGui, ReShade add-on API, MinHook, AMD FidelityFX API,
-  Intel XeSS SDK, NVIDIA Streamline headers, lmxxf, dlss5-nr-amd-custom), with their LICENSE files;
-- source/GDstudio/ressources/licenses, source/GDstudio/ressources/THIRD-PARTY-NOTICES.md,
-  source/HoteNR/ressources/licenses and source/HoteNR/LICENCES.md;
-- the fonts (SIL Open Font License) and the files listed in BUILD.md as shipped as they are.
+Third-party components (ReShade, Dear ImGui, MinHook, AMD FidelityFX, Intel XeSS, NVIDIA Streamline, the Mochizuki
+engine, the AMD neural rendering runtime, the fonts and the other files shipped as they are) keep their own
+licences, which this notice does not change. They are shipped with the mod.

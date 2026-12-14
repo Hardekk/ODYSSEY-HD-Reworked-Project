@@ -155,11 +155,7 @@ Assassin's Creed Odyssey belongs to Ubisoft. This is a fan project, not affiliat
 
 ## Source code
 
-The source of everything compiled in the installer is in [`source/`](source/), with the build steps in [BUILD.md](BUILD.md):
-- `source/installer`: the installer (Python) and the setup executable (C).
-- `source/GDstudio`: the GDstudio ReShade add-on (C++).
-- `source/HoteNR`: the HoteNR neural rendering add-on (C++) and the build script of the Mochizuki engine.
-- `source/PathLight`: the PathLight shader.
+The source code is not public for now. The project is still in development, and I keep my work to myself while it is, so that nobody takes it. The third-party components used by the mod keep their own licences, which are shipped with it.
 
 ## AI disclosure
 
@@ -169,4 +165,4 @@ Finally, it helped me make the DX11 bridge for the DLSS 5 part, for AMD and NVID
 
 ## License
 
-All rights reserved. The source code is here to be read and checked, not reused: see [LICENSE](LICENSE). Third-party components keep their own licences.
+All rights reserved: see [LICENSE](LICENSE). Third-party components keep their own licences.
